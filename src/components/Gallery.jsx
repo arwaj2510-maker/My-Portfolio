@@ -24,6 +24,7 @@ function Gallery() {
     return (
         <div className="gallery-section" data-aos="zoom-in-left">
             <h2>Image Gallery</h2>
+            <hr className="gallery-hr" data-aos="fade-left" />
 
             <div className="gallery-grid">
                 {images.map((img, index) => (

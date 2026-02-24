@@ -7,7 +7,7 @@ function Footer() {
 
                 {/* Left Section */}
                 <div className="footer-about">
-                    <h2>Money.</h2>
+                    <h2>Arwaj Khan .</h2>
                     <p>
                         Passionate Web Developer building modern, responsive and
                         user-friendly web applications.
