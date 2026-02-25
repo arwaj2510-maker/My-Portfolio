@@ -13,8 +13,6 @@ function Portfolio() {
                 Here are some of my recent projects. I have worked on a variety of web applications, ranging from small business websites to large-scale web platforms.
             </p>
             <div className="projects-links">
-
-
                 <div>
                     <a href="https://clothif-y-47i2.vercel.app/">
                         <img src={s2} alt="Clothif Y" className="portfolio-image" data-aos="fade-left" />
